@@ -1,0 +1,36 @@
+{
+ "updated": "2026-12-26T15:23:43.690Z",
+ "blog": "azll3",
+ "tag": "project j",
+ "posts": [
+  {
+   "id": "49a21c12-6b62-4f57-a4bd-22599362f477",
+   "title": "Project_J v0.01",
+   "at": 1798285838,
+   "text": "Preview №1 - Testing pyromancy skills",
+   "locked": false,
+   "media": [
+    {
+     "type": "video",
+     "src": "https://iv.okcdn.ru/videoPreview?id=22702274185955&type=39&idx=2&scl=4&tkn=C7tGZGlyIaL-VnY6zXt8FdgHSRY",
+     "seconds": 77
+    },
+    {
+     "type": "video",
+     "src": "https://iv.okcdn.ru/videoPreview?id=22702331857635&type=39&idx=1&scl=4&tkn=Uf761-GQvetBgvVovyhSXQXlYf4",
+     "seconds": 72
+    },
+    {
+     "type": "video",
+     "src": "https://iv.okcdn.ru/videoPreview?id=22702299089635&type=39&idx=1&scl=4&tkn=8LeJyHU8X8kiIJEsaibLCJrEYus",
+     "seconds": 59
+    },
+    {
+     "type": "video",
+     "src": "https://iv.okcdn.ru/videoPreview?id=22702541310691&type=39&idx=1&scl=4&tkn=-nGt9S6Ee0_joKD-HxFHaVMfiIM",
+     "seconds": 145
+    }
+   ]
+  }
+ ]
+}
