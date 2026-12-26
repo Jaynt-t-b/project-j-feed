@@ -1,0 +1,21 @@
+name: Диагностика
+on:
+  push:
+    paths: [.github/workflows/diagnose.yml]
+permissions: {}
+jobs:
+  check:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 3
+    steps:
+      - shell: bash
+        run: |
+          for p in blog/azll3 'blog/azll3/post/?limit=5' blog/azll3/post/49a21c12-6b62-4f57-a4bd-22599362f477 blog/boosty 'blog/boosty/post/?limit=1'; do
+            echo "DIAG $p => $(curl -s -m 15 -o body -w '%{http_code}' "https://api.boosty.to/v1/$p") $(head -c 160 body | tr '\n' ' ')"
+          done
+          echo "DIAG page => $(curl -s -m 15 -o /dev/null -w '%{http_code}' https://boosty.to/azll3)"
+          echo "DIAG country => $(curl -s -m 10 https://www.cloudflare.com/cdn-cgi/trace | grep -E '^loc=')"
